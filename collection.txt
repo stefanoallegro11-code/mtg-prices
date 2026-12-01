@@ -267,3 +267,5 @@
 1 Blood Celebrant (LGN) 61 *F*
 1 Regrowth (SLD) 2889 *F*
 1 Life from the Loam (RVR) 350 *F*
+1 Death Baron (PM19) 90 *F*
+1 Dance of the Dead (PF26) 14 *F*

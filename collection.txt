@@ -269,4 +269,9 @@
 1 Life from the Loam (RVR) 350 *F*
 1 Death Baron (PM19) 90 *F*
 1 Dance of the Dead (PF26) 14 *F*
-1 Ashnod's Altar (BRR) 67 *F*
+1 Swamp (SLD) 119 *F*
+1 Talion, the Kindly Lord (WOE) 301 *F*
+1 Colossus Hammer (SLD) 1866 *F*
+1 Sensei's Divining Top (2X2) 398 *F*
+1 Grafdigger's Cage (SLD) 324 *F*
+1 Rogue's Passage (SLD) 607 *F*

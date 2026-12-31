@@ -1615,6 +1615,54 @@
    "set": "lgn",
    "foil": true,
    "price": 10.0
+  },
+  {
+   "name": "Swamp",
+   "set": "sld",
+   "foil": true,
+   "price": 20
+  },
+  {
+   "name": "Talion, the Kindly Lord",
+   "set": "woe",
+   "foil": true,
+   "price": 19.5
+  },
+  {
+   "name": "Colossus Hammer",
+   "set": "sld",
+   "foil": true,
+   "price": 8
+  },
+  {
+   "name": "Sensei's Divining Top",
+   "set": "2x2",
+   "foil": true,
+   "price": 55
+  },
+  {
+   "name": "Grafdigger's Cage",
+   "set": "sld",
+   "foil": true,
+   "price": 22.5
+  },
+  {
+   "name": "Rogue's Passage",
+   "set": "sld",
+   "foil": true,
+   "price": 27
+  },
+  {
+   "name": "Dance of the Dead",
+   "set": "pf26",
+   "foil": true,
+   "price": 14
+  },
+  {
+   "name": "Death Baron",
+   "set": "pm19",
+   "foil": true,
+   "price": 17.5
   }
  ]
 }
